@@ -1,0 +1,106 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: hsl(47, 88%, 63%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 15px;
+  box-shadow: 10px 10px 0px hsl(0, 0%, 7%);
+  width: 350px;
+  padding: 20px;
+  text-align: left;
+  border: 1px solid black;
+}
+
+.main-image {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.learning-btn {
+  background-color: hsl(47, 88%, 63%);
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 12px;
+  margin-top: 15px;
+  cursor: default;
+}
+
+.date {
+  color: hsl(0, 0%, 7%) ;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.title {
+  color: hsl(47, 88%, 63%);
+  font-weight: 800;
+  font-size: 22px;
+}
+ .title:hover {
+  color: hsl(47, 88%, 63%);
+  cursor: pointer;
+}
+
+.description {
+  color: hsl(0, 0%, 42%);
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+ 
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 30px;
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+  text-decoration: none;
+}
+ @media (max-width: 480px) {
+
+  .card {
+     
+    width: 100%;
+    max-width: 320px;
+    padding: 20px;
+  }
+
+  .main-image {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+  }
+
+  .title {
+    color: #000; 
+  }
+}
